@@ -12,6 +12,8 @@ safe to keep only as an archival reference, but it is not needed for normal deve
 import re
 
 
+import utils.transport
+import utils.session
 def refactor():
     with open("contracts/payment/src/lib.rs", "r") as f:
         content = f.read()
